@@ -2314,4 +2314,9 @@ export const baseClasses: Entry[] = [
         author: 'MiraiShadow',
         link: 'https://www.tgdmb.com/phpBB3/viewtopic.php?t=58301',
     },
+    {
+        name: 'Bleach Quincy',
+        author: 'MiraiShadow',
+        link: 'https://www.tgdmb.com/phpBB3/viewtopic.php?t=58305',
+    },
 ]
