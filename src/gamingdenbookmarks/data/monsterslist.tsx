@@ -398,6 +398,7 @@ export const monsters: MonsterEntry[] = [
             { name: "Rahkshi", link: "https://www.tgdmb.com/phpBB3/viewtopic.php?p=468258#p468258" },
             { name: "Schalris", link: "https://tgdmb.com/phpBB3/viewtopic.php?p=416756#p416756" },
             { name: "Shiere", link: "https://tgdmb.com/phpBB3/viewtopic.php?p=384686#p384686" },
+            { name: "Shira", link: "https://www.tgdmb.com/phpBB3/viewtopic.php?p=581628#p581628" },
             { name: "Sibyllic Guardian", link: "https://www.tgdmb.com/phpBB3/viewtopic.php?p=572349#p572349" },
             { name: "Spectral Death", link: "https://tgdmb.com/phpBB3/viewtopic.php?p=384700#p384700" },
             { name: "Wood Giant", link: "https://tgdmb.com/phpBB3/viewtopic.php?p=383039#p383039" },
